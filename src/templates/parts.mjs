@@ -121,7 +121,7 @@ export function header(current = '') {
 
 export function footer() {
   const m = site.map;
-  const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(site.address ? `${site.name}, ${m.query}` : m.query)}&z=${m.zoom}&output=embed`;
+  const mapSrc = m.embedSrc || `https://maps.google.com/maps?q=${encodeURIComponent(site.address ? `${site.name}, ${m.query}` : m.query)}&z=${m.zoom}&output=embed`;
   const half = Math.ceil(services.length / 2);
   return `<footer class="site-footer">
   <div class="wrap site-footer__grid">
@@ -145,7 +145,7 @@ export function footer() {
     <div class="site-footer__map">
       <p class="site-footer__head">Find us</p>
       <div class="map-frame">
-        <iframe title="Map of ${esc(m.query)}" src="${mapSrc}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <iframe title="Map of ${esc(m.query)}" src="${esc(mapSrc)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
       <p class="site-footer__small">Serving homes and businesses across ${esc(site.cityLong)} and nearby communities.</p>
     </div>

@@ -37,6 +37,9 @@ export const site = {
     lat: 33.3203,
     lng: -111.9971,
     zoom: 13,
+    // Google Business Profile embed (Maps → Share → Embed a map). Used when set;
+    // otherwise the footer falls back to an address search built from `query`.
+    embedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d186592.26378214665!2d-112.2144380885464!3d33.49997898720513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa9777865286c8fed%3A0x99f1b7a4e98caad3!2sAhwatukee%20Epoxy%20Flooring!5e1!3m2!1sen!2sus!4v1795837052995!5m2!1sen!2sus',
   },
 
   serviceAreas: [
