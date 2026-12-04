@@ -24,6 +24,8 @@ const pages = [
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 await cp(join(root, 'src/assets'), join(out, 'assets'), { recursive: true });
+// Files served from the site root (temporary favicon set).
+await cp(join(root, 'src/root'), out, { recursive: true });
 
 for (const p of pages) {
   const file = join(out, p.path, 'index.html');

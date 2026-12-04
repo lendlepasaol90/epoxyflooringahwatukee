@@ -33,7 +33,7 @@ No `npm install` is needed to build. Wrangler is only needed to deploy from the 
    - `LEAD_WEBHOOK_URL` — any URL that accepts a JSON POST (Zapier, Make, Formspree, CRM webhook), or
    - `WEB3FORMS_ACCESS_KEY` — free email delivery via web3forms.com.
    Leads are always written to the Worker logs as a backup.
-3. **Logo and favicon** — replace the dashed placeholder in `src/templates/parts.mjs` (`logo-slot`) and add favicon links in `src/templates/layout.mjs`.
+3. **Logo and favicon** — replace the dashed placeholder in `src/templates/parts.mjs` (`logo-slot`) The favicon is a temporary "A" placeholder (`favicon.ico`, `favicon.svg`, `apple-touch-icon.png` in `src/root/`, copied to the site root by the build and linked from `src/templates/layout.mjs`); replace those three files with the real mark.
 4. **Custom domain** — attach `epoxyflooringahwatukee.com` and `www` to the Worker (www redirects to the apex automatically).
 
 ## Images
